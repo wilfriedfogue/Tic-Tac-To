@@ -1,0 +1,6 @@
+# Compiled bytecode: produced by javac, rebuilt on demand.
+out/
+*.class
+
+# Packaged builds
+*.jar
